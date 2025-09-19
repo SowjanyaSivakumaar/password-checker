@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Strength & Breach Checker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 Password Strength & Breach Checker</h1>
+    <p class="subtitle">Check your password strength and if it’s been exposed.</p>
+
+    <div class="input-group">
+      <input type="password" id="password" placeholder="Enter your password">
+      <button id="checkBtn">Check</button>
+    </div>
+
+    <div id="strength" class="result"></div>
+    <div id="breach" class="result"></div>
+  </div>
+</body>
+</html>
